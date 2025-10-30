@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grand Vista Hotel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <h1>Grand Vista Hotel</h1>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hotel">Hotel</a></li>
+        <li><a href="#reception">Reception</a></li>
+        <li><a href="#bar">Bar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hotel Section -->
+    <section id="hotel" class="hotel-section">
+      <div class="container">
+        <h2>Welcome to Grand Vista Hotel</h2>
+        <div class="hotel-content">
+          <div class="hotel-info">
+            <h3>About Our Hotel</h3>
+            <p>Experience luxury and comfort at Grand Vista Hotel, where exceptional service meets elegant accommodations. Our hotel offers breathtaking views and world-class amenities for an unforgettable stay.</p>
+            
+            <div class="features">
+              <div class="feature">
+                <h4>Premium Amenities</h4>
+                <p>Spa, fitness center, pool, and concierge services</p>
+              </div>
+              <div class="feature">
+                <h4>Fine Dining</h4>
+                <p>Award-winning restaurant and rooftop bar</p>
+              </div>
+              <div class="feature">
+                <h4>Business Center</h4>
+                <p>Meeting rooms and conference facilities</p>
+              </div>
+            </div>
+          </div>
+          <div class="hotel-image">
+            <img 
+              src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800" 
+              alt="Hotel exterior view"
+              onerror="this.src='https://dummyimage.com/800x600/e5e5e5/666666?text=Hotel+Exterior'"
+            >
+          </div>
+        </div>
+
+        <div class="location-section">
+          <h3>Our Location</h3>
+          <div class="location-content">
+            <div class="address">
+              <h4>Address</h4>
+              <p>123 Ocean Drive<br>
+              Miami Beach, FL 33139<br>
+              United States</p>
+              
+              <div class="contact-info">
+                <p><strong>Phone:</strong> +1 (305) 555-0123</p>
+                <p><strong>Email:</strong> info@grandvistahotel.com</p>
+              </div>
+            </div>
+            <div class="location-highlights">
+              <h4>Nearby Attractions</h4>
+              <ul>
+                <li>South Beach - 2 minutes walk</li>
+                <li>Art Deco District - 5 minutes walk</li>
+                <li>Lincoln Road - 10 minutes walk</li>
+                <li>Miami International Airport - 20 minutes drive</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reception Section -->
+    <section id="reception" class="reception-section">
+      <div class="container">
+        <h2>Reception & Pricing</h2>
+        <div class="reception-content">
+          <div class="room-types">
+            <div class="room-card">
+              <img 
+                src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                alt="Standard room"
+                onerror="this.src='https://dummyimage.com/400x300/e5e5e5/666666?text=Standard+Room'"
+              >
+              <div class="room-info">
+                <h3>Standard Room</h3>
+                <p>Comfortable accommodation with modern amenities</p>
+                <ul class="room-features">
+                  <li>Queen size bed</li>
+                  <li>City view</li>
+                  <li>Free WiFi</li>
+                  <li>Mini fridge</li>
+                </ul>
+                <div class="price">$149/night</div>
+                <button class="book-btn" onclick="bookRoom('Standard Room')">Book Now</button>
+              </div>
+            </div>
+
+            <div class="room-card">
+              <img 
+                src="https://images.pexels.com/photos/271643/pexels-photo-271643.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                alt="Deluxe suite"
+                onerror="this.src='https://dummyimage.com/400x300/e5e5e5/666666?text=Deluxe+Suite'"
+              >
+              <div class="room-info">
+                <h3>Deluxe Suite</h3>
+                <p>Spacious suite with premium amenities and ocean view</p>
+                <ul class="room-features">
+                  <li>King size bed</li>
+                  <li>Ocean view</li>
+                  <li>Separate living area</li>
+                  <li>Premium bathroom</li>
+                </ul>
+                <div class="price">$299/night</div>
+                <button class="book-btn" onclick="bookRoom('Deluxe Suite')">Book Now</button>
+              </div>
+            </div>
+
+            <div class="room-card">
+              <img 
+                src="https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                alt="Presidential suite"
+                onerror="this.src='https://dummyimage.com/400x300/e5e5e5/666666?text=Presidential+Suite'"
+              >
+              <div class="room-info">
+                <h3>Presidential Suite</h3>
+                <p>Ultimate luxury with panoramic views and exclusive services</p>
+                <ul class="room-features">
+                  <li>Master bedroom + guest room</li>
+                  <li>Panoramic ocean view</li>
+                  <li>Private balcony</li>
+                  <li>Butler service</li>
+                </ul>
+                <div class="price">$599/night</div>
+                <button class="book-btn" onclick="bookRoom('Presidential Suite')">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="reception-info">
+            <h3>Reception Services</h3>
+            <div class="services-grid">
+              <div class="service">
+                <h4>Check-in / Check-out</h4>
+                <p>Check-in: 3:00 PM<br>Check-out: 11:00 AM</p>
+              </div>
+              <div class="service">
+                <h4>Concierge</h4>
+                <p>24/7 assistance for reservations, tours, and recommendations</p>
+              </div>
+              <div class="service">
+                <h4>Valet Parking</h4>
+                <p>$25/night - Secure parking with valet service</p>
+              </div>
+              <div class="service">
+                <h4>Room Service</h4>
+                <p>Available 24/7 with extensive menu options</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bar Section -->
+    <section id="bar" class="bar-section">
+      <div class="container">
+        <h2>Rooftop Bar & Lounge</h2>
+        <div class="bar-content">
+          <div class="bar-info">
+            <h3>Sky Lounge</h3>
+            <p>Enjoy handcrafted cocktails and stunning panoramic views at our rooftop bar. Open daily with live music on weekends.</p>
+            
+            <div class="bar-hours">
+              <h4>Hours</h4>
+              <p>Monday - Thursday: 5:00 PM - 12:00 AM<br>
+              Friday - Sunday: 5:00 PM - 2:00 AM</p>
+            </div>
+
+            <div class="bar-features">
+              <div class="feature">
+                <h4>Signature Cocktails</h4>
+                <p>Expertly crafted drinks with premium spirits</p>
+              </div>
+              <div class="feature">
+                <h4>Light Bites</h4>
+                <p>Gourmet appetizers and small plates</p>
+              </div>
+              <div class="feature">
+                <h4>Live Entertainment</h4>
+                <p>DJ sets and live music on weekends</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bar-image">
+            <img 
+              src="https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg?auto=compress&cs=tinysrgb&w=800" 
+              alt="Rooftop bar with city view"
+              onerror="this.src='https://dummyimage.com/800x600/e5e5e5/666666?text=Rooftop+Bar'"
+            >
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <h3>Featured Menu</h3>
+          <div class="menu-categories">
+            <div class="menu-category">
+              <h4>Signature Cocktails</h4>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <span class="item-name">Vista Sunset</span>
+                  <span class="item-price">$16</span>
+                  <p class="item-description">Tequila, passion fruit, lime, agave</p>
+                </div>
+                <div class="menu-item">
+                  <span class="item-name">Ocean Breeze</span>
+                  <span class="item-price">$14</span>
+                  <p class="item-description">Vodka, blue curacao, coconut, pineapple</p>
+                </div>
+                <div class="menu-item">
+                  <span class="item-name">Miami Vice</span>
+                  <span class="item-price">$15</span>
+                  <p class="item-description">Rum, strawberry, coconut cream</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-category">
+              <h4>Premium Spirits</h4>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <span class="item-name">Top Shelf Whiskey</span>
+                  <span class="item-price">$18-25</span>
+                  <p class="item-description">Selection of premium whiskeys</p>
+                </div>
+                <div class="menu-item">
+                  <span class="item-name">Craft Gin & Tonic</span>
+                  <span class="item-price">$12</span>
+                  <p class="item-description">Premium gin with artisanal tonic</p>
+                </div>
+                <div class="menu-item">
+                  <span class="item-name">Wine Selection</span>
+                  <span class="item-price">$10-20</span>
+                  <p class="item-description">Curated wines by the glass</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="menu-category">
+              <h4>Light Bites</h4>
+              <div class="menu-items">
+                <div class="menu-item">
+                  <span class="item-name">Truffle Arancini</span>
+                  <span class="item-price">$14</span>
+                  <p class="item-description">Crispy risotto balls with truffle oil</p>
+                </div>
+                <div class="menu-item">
+                  <span class="item-name">Tuna Tartare</span>
+                  <span class="item-price">$18</span>
+                  <p class="item-description">Fresh tuna with avocado and citrus</p>
+                </div>
+                <div class="menu-item">
+                  <span class="item-name">Charcuterie Board</span>
+                  <span class="item-price">$22</span>
+                  <p class="item-description">Selection of meats, cheeses, and accompaniments</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Grand Vista Hotel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
